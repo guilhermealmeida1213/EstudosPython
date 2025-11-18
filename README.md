@@ -1,1 +1,1 @@
-<h1>Sejam bem vindo!</h1>
+<h1>Sejam bem vindos!</h1>
