@@ -1,0 +1,16 @@
+print("========== Entrada e Saída de dados no Python ==========")
+print('''Basicamente utiliza-se o comando de saida o print(), pois é ele que irá retornar algo para o usuário.
+Já o comando de entrada é o input, nele o usuário irá armazenar informação. Confira alguns Exemplos abaixo:''')
+nome = input("Digite seu nome: ")
+print(nome)
+print("\n")
+print("========== TIPOS DE VARIÁVEL ==========")
+print("int - PARA INTEIROS")
+print("str - PARA STRING/CARACTÉR")
+print("float - PARA NÚMEROS REIAS")
+print("\n")
+print("========== TIPO DE LISTAS ==========")
+print("list [] - PARA LISTA SEQUÊNCIA")
+print("tuple () - LISTA IMUTÁVEL")
+print("dice {} - GUARDAR PARES DE CHAVES")
+
